@@ -1,6 +1,6 @@
 # API changelog
 
-#### 2026.08.25
+#### 2026.12.01
 
 A new **DELETE** endpoint has been added to the [Order Resource](../api/order.md):
 
