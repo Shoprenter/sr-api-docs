@@ -27,7 +27,7 @@
         {
             "name": "author",
             "description": {
-                "en": "Name of the author. Between 3 and 64 characters (leading and trailing spaces are trimmed), it must not contain the characters <code>&lt;</code> <code>&gt;</code> <code>\"</code>."
+                "en": "Name of the author. Between 3 and 64 characters (leading and trailing spaces are trimmed)."
             },
             "required": true,
             "readonly": false
@@ -35,7 +35,7 @@
         {
             "name": "text",
             "description": {
-                "en": "Text of the review. HTML tags are stripped, leading and trailing spaces are trimmed. Maximum 65000 characters, it must not contain the <code>]]&gt;</code> sequence."
+                "en": "Text of the review. HTML tags are stripped, leading and trailing spaces are trimmed. Maximum 65000 characters."
             },
             "required": true,
             "readonly": false
@@ -75,7 +75,7 @@
         {
             "name": "dateUpdated",
             "description": {
-                "en": "Date of the last modification in <strong>YYYY-MM-DDTHH:MM:SS</strong> format."
+                "en": "Date of the last modification in <strong>YYYY-MM-DDTHH:MM:SS</strong> format. It is <strong>null</strong> until the review has been modified."
             },
             "required": false,
             "readonly": true
@@ -124,13 +124,13 @@
                 {
                     "name": "createdAfter",
                     "description": {
-                        "en": "Search parameter (Reviews created after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                        "en": "Search parameter (Reviews created on or after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
                     }
                 },
                 {
                     "name": "createdBefore",
                     "description": {
-                        "en": "Search parameter (Reviews created before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                        "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
                     }
                 }
             ],
@@ -243,13 +243,13 @@
                 {
                     "name": "createdAfter",
                     "description": {
-                        "en": "Search parameter (Reviews created after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                        "en": "Search parameter (Reviews created on or after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
                     }
                 },
                 {
                     "name": "createdBefore",
                     "description": {
-                        "en": "Search parameter (Reviews created before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                            "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
                     }
                 }
             ],

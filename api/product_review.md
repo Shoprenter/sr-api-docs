@@ -58,7 +58,7 @@ The reviews of a product can also be reached through the `productReviews` link o
 
 <template v-slot:responseJSON>
 
-<<< @/docs/fixtures/api/product_review/response/json/get_id.json
+<<< @/docs/fixtures/api/product_review/response/json/post.json
 
 </template>
 
@@ -124,9 +124,10 @@ In case of an error the response contains a human-readable message (`error`) and
 | 400 | `author_too_short`, `author_too_long`, `author_invalid_characters` | The `author` field is invalid. |
 | 400 | `text_too_long`, `text_invalid_characters` | The `text` field is invalid. |
 | 400 | `rating_out_of_range` | The `rating` is not between 0 and 5. |
-| 400 | `status_unsupported` | The `status` is not 0 or 1. |
+| 400 | `status_unsupported` | The `status` (field or filter) is not 0 or 1. |
 | 401 | `unauthorized` | The access token is missing, invalid or expired. |
 | 403 | `forbidden` | The access token does not have the required scope. |
 | 404 | `product_not_found` | There is no product with the given identifier. |
 | 404 | `product_review_not_found` | There is no review with the given identifier (under the given product). |
+| 404 | `not_found` | Unknown Merchant API path (e.g. `/merchant-api/products/abc/reviews`). |
 | 500 | `internal_error` | An unexpected error occurred. |
