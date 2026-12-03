@@ -1,5 +1,11 @@
 # API changelog
 
+#### 2026.12.03
+
+A change has been made to the [ShippingLane Resource](../api/shipping_lane.md):
+
+- The **costNet** field only accepts numbers greater than or equal to 0. Negative or non-numeric values are rejected with a **400** status code (error code 40005). This also applies to the shipping lanes sent through the [ShippingModeExtend Resource](../api/shipping_mode_extend.md).
+
 #### 2026.12.01
 
 A new **DELETE** endpoint has been added to the [Order Resource](../api/order.md):

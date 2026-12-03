@@ -35,7 +35,7 @@
         {
             "name": "costNet",
             "description": {
-                "en": "Net cost."
+                "en": "Net cost.<br>A number greater than or equal to 0. Negative or non-numeric values are rejected with HTTP 400 (error code 40005)."
             },
             "required": false,
             "readonly": false
