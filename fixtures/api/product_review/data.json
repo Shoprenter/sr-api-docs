@@ -1,0 +1,276 @@
+{
+    "properties": [
+        {
+            "name": "id",
+            "description": {
+                "en": "Product review identifier (integer)."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "productId",
+            "description": {
+                "en": "Inner identifier (integer) of the reviewed product. It is taken from the URL, so it cannot be set in the request body."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "customerId",
+            "description": {
+                "en": "Inner identifier (integer) of the customer who wrote the review. <strong>0</strong> means a guest (not logged-in) author. If a non-zero value is given, the customer must exist. Default: 0."
+            },
+            "required": false,
+            "readonly": false
+        },
+        {
+            "name": "author",
+            "description": {
+                "en": "Name of the author. Between 3 and 64 characters (leading and trailing spaces are trimmed)."
+            },
+            "required": true,
+            "readonly": false
+        },
+        {
+            "name": "text",
+            "description": {
+                "en": "Text of the review. HTML tags are stripped, leading and trailing spaces are trimmed. Maximum 65000 characters."
+            },
+            "required": true,
+            "readonly": false
+        },
+        {
+            "name": "rating",
+            "description": {
+                "en": "Rating of the product. Integer between 0 and 5."
+            },
+            "required": true,
+            "readonly": false
+        },
+        {
+            "name": "status",
+            "description": {
+                "en": "Status of the review. Values: 0 (disabled), 1 (enabled). Only enabled reviews are displayed in the storefront. Default: 0."
+            },
+            "required": false,
+            "readonly": false
+        },
+        {
+            "name": "verifiedPurchase",
+            "description": {
+                "en": "Whether the author has purchased the product. Boolean value, set by the system."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "dateCreated",
+            "description": {
+                "en": "Date of the review in <strong>YYYY-MM-DDTHH:MM:SS</strong> format (e.g. 2026-01-01T00:00:00). Default: the time of the creation."
+            },
+            "required": false,
+            "readonly": false
+        },
+        {
+            "name": "dateUpdated",
+            "description": {
+                "en": "Date of the last modification in <strong>YYYY-MM-DDTHH:MM:SS</strong> format. It is <strong>null</strong> until the review has been modified."
+            },
+            "required": false,
+            "readonly": true
+        }
+    ],
+    "endpoints": {
+        "getCollection": {
+            "method": "GET",
+            "url": {
+                "en": "\/merchant-api\/products\/{productId}\/reviews"
+            },
+            "description": {
+                "en": "Used to retrieve the reviews of a specific product. The items are ordered by creation date, newest first."
+            },
+            "parameters": [
+                {
+                    "name": "page",
+                    "description": {
+                        "en": "The serial number of the given page, starting from 0. Default: 0."
+                    }
+                },
+                {
+                    "name": "limit",
+                    "description": {
+                        "en": "Number of items displayed on a page. Maximum 200. Default: 50."
+                    }
+                },
+                {
+                    "name": "customerId",
+                    "description": {
+                        "en": "Search parameter (Inner identifier of the customer, 0 for guest authors)."
+                    }
+                },
+                {
+                    "name": "status",
+                    "description": {
+                        "en": "Search parameter (Status of the review: 0 or 1)."
+                    }
+                },
+                {
+                    "name": "verifiedPurchase",
+                    "description": {
+                        "en": "Search parameter (Verified purchase: true, false, 1 or 0)."
+                    }
+                },
+                {
+                    "name": "createdAfter",
+                    "description": {
+                        "en": "Search parameter (Reviews created on or after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                    }
+                },
+                {
+                    "name": "createdBefore",
+                    "description": {
+                        "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                    }
+                }
+            ],
+            "example": {
+                "url": "\/merchant-api\/products\/49\/reviews?page=0&limit=25",
+                "statusCode": "200"
+            }
+        },
+        "get": {
+            "method": "GET",
+            "url": {
+                "en": "\/merchant-api\/products\/{productId}\/reviews\/{reviewId}"
+            },
+            "description": {
+                "en": "Used to retrieve a specific review of a specific product."
+            },
+            "parameters": [],
+            "example": {
+                "url": "\/merchant-api\/products\/49\/reviews\/12",
+                "statusCode": "200"
+            }
+        },
+        "post": {
+            "method": "POST",
+            "url": {
+                "en": "\/merchant-api\/products\/{productId}\/reviews"
+            },
+            "description": {
+                "en": "It is used to create a review for a specific product. Read-only fields sent in the request body are ignored."
+            },
+            "parameters": [],
+            "example": {
+                "url": "\/merchant-api\/products\/49\/reviews",
+                "statusCode": "201"
+            }
+        },
+        "put": {
+            "method": "PUT",
+            "url": {
+                "en": "\/merchant-api\/products\/{productId}\/reviews\/{reviewId}"
+            },
+            "description": {
+                "en": "It is used for modification only. Only the fields sent in the request body are modified, the others keep their value. Read-only fields sent in the request body are ignored."
+            },
+            "parameters": [],
+            "example": {
+                "url": "\/merchant-api\/products\/49\/reviews\/12",
+                "statusCode": "200"
+            }
+        },
+        "delete": {
+            "method": "DELETE",
+            "url": {
+                "en": "\/merchant-api\/products\/{productId}\/reviews\/{reviewId}"
+            },
+            "description": {
+                "en": "Used for deletion."
+            },
+            "parameters": [],
+            "example": {
+                "url": "\/merchant-api\/products\/49\/reviews\/12",
+                "statusCode": "204 or 404"
+            }
+        },
+        "getCollectionShopWide": {
+            "method": "GET",
+            "url": {
+                "en": "\/merchant-api\/productReviews"
+            },
+            "description": {
+                "en": "Used to retrieve the reviews of all products of the shop. The items are ordered by creation date, oldest first."
+            },
+            "parameters": [
+                {
+                    "name": "page",
+                    "description": {
+                        "en": "The serial number of the given page, starting from 0. Default: 0."
+                    }
+                },
+                {
+                    "name": "limit",
+                    "description": {
+                        "en": "Number of items displayed on a page. Maximum 200. Default: 50."
+                    }
+                },
+                {
+                    "name": "productId",
+                    "description": {
+                        "en": "Search parameter (Inner identifier of the product)."
+                    }
+                },
+                {
+                    "name": "customerId",
+                    "description": {
+                        "en": "Search parameter (Inner identifier of the customer, 0 for guest authors)."
+                    }
+                },
+                {
+                    "name": "status",
+                    "description": {
+                        "en": "Search parameter (Status of the review: 0 or 1)."
+                    }
+                },
+                {
+                    "name": "verifiedPurchase",
+                    "description": {
+                        "en": "Search parameter (Verified purchase: true, false, 1 or 0)."
+                    }
+                },
+                {
+                    "name": "createdAfter",
+                    "description": {
+                        "en": "Search parameter (Reviews created on or after the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                    }
+                },
+                {
+                    "name": "createdBefore",
+                    "description": {
+                            "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                    }
+                }
+            ],
+            "example": {
+                "url": "\/merchant-api\/productReviews?createdAfter=2026-01-01T00:00:00&limit=100",
+                "statusCode": "200"
+            }
+        },
+        "getShopWide": {
+            "method": "GET",
+            "url": {
+                "en": "\/merchant-api\/productReviews\/{reviewId}"
+            },
+            "description": {
+                "en": "Used to retrieve a specific review without knowing the product it belongs to."
+            },
+            "parameters": [],
+            "example": {
+                "url": "\/merchant-api\/productReviews\/12",
+                "statusCode": "200"
+            }
+        }
+    }
+}

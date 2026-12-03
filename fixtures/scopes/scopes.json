@@ -675,6 +675,15 @@
       "DELETE": "product.product:write"
     }
   },
+  "product_review": {
+    "endpoint": "merchant-api/products/{productId}/reviews, merchant-api/productReviews",
+    "methods": {
+      "GET": "product.product:read",
+      "POST": "product.product:write",
+      "PUT": "product.product:write",
+      "DELETE": "product.product:write"
+    }
+  },
   "product_special": {
     "endpoint": "productSpecials",
     "methods": {

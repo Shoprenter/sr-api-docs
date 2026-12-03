@@ -1,0 +1,32 @@
+{
+    "page": 0,
+    "limit": 25,
+    "itemCount": 2,
+    "pageCount": 1,
+    "items": [
+        {
+            "id": 13,
+            "productId": 49,
+            "customerId": 154,
+            "author": "Jane Smith",
+            "text": "Good quality, but the size runs a bit small.",
+            "rating": 4,
+            "status": 1,
+            "verifiedPurchase": true,
+            "dateCreated": "2026-11-25T09:12:45",
+            "dateUpdated": "2026-11-26T10:00:00"
+        },
+        {
+            "id": 12,
+            "productId": 49,
+            "customerId": 0,
+            "author": "John Doe",
+            "text": "Great product, fast delivery!",
+            "rating": 5,
+            "status": 1,
+            "verifiedPurchase": false,
+            "dateCreated": "2026-11-20T14:30:00",
+            "dateUpdated": null
+        }
+    ]
+}

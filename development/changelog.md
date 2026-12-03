@@ -1,5 +1,26 @@
 # API changelog
 
+#### 2026.12.10
+
+A new API Resource [ProductReview](../api/product_review.md) has been added.
+This resource allows you to list, retrieve, create, modify and delete product reviews.
+
+- This is an **API2 (Merchant API)** resource: the requests must be sent to `https://shopname.api2.myshoprenter.hu` with the `/merchant-api` prefix, authenticated with an OAuth access token. The endpoints use inner (integer) identifiers and support JSON format only.
+- New endpoints:
+  - `GET /merchant-api/products/{productId}/reviews`
+  - `POST /merchant-api/products/{productId}/reviews`
+  - `GET /merchant-api/products/{productId}/reviews/{reviewId}`
+  - `PUT /merchant-api/products/{productId}/reviews/{reviewId}`
+  - `DELETE /merchant-api/products/{productId}/reviews/{reviewId}`
+  - `GET /merchant-api/productReviews`
+  - `GET /merchant-api/productReviews/{reviewId}`
+- Required scopes: `product.product:read` (GET) and `product.product:write` (POST, PUT, DELETE).
+
+A change has been made to the [Product Resource](../api/product.md):
+
+- A new link has been added: **productReviews**. It points to the reviews of the product.
+- When a product is deleted, its reviews are deleted as well.
+
 #### 2026.12.01
 
 A new **DELETE** endpoint has been added to the [Order Resource](../api/order.md):
