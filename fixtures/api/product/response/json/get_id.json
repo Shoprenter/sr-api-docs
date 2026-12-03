@@ -116,5 +116,8 @@
     },
     "productAddonProductRelations": {
         "href": "https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTQzOTA="
+    },
+    "productReviews": {
+        "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/1/reviews"
     }
 }

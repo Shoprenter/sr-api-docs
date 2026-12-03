@@ -137,6 +137,9 @@
             <productAddonProductRelations>
                 <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
             </productAddonProductRelations>
+            <productReviews>
+                <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/1/reviews]]></href>
+            </productReviews>
         </item>
         <item>
             <href><![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTMwMTI=]]></href>
@@ -261,6 +264,9 @@
             <productAddonProductRelations>
                 <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
             </productAddonProductRelations>
+            <productReviews>
+                <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/2/reviews]]></href>
+            </productReviews>
         </item>
         <item>
             <href><![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTM5NzU=]]></href>
@@ -385,6 +391,9 @@
             <productAddonProductRelations>
                 <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
             </productAddonProductRelations>
+            <productReviews>
+                <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/3/reviews]]></href>
+            </productReviews>
         </item>
         <item>
             <href><![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTM5NzY=]]></href>
@@ -509,6 +518,9 @@
             <productAddonProductRelations>
                 <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
             </productAddonProductRelations>
+            <productReviews>
+                <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/4/reviews]]></href>
+            </productReviews>
         </item>
         <item>
             <href><![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTQzOTA=]]></href>
@@ -633,6 +645,9 @@
             <productAddonProductRelations>
                 <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
             </productAddonProductRelations>
+            <productReviews>
+                <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/5/reviews]]></href>
+            </productReviews>
         </item>
     </items>
 </response>

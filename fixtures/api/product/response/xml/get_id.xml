@@ -121,4 +121,7 @@
     <productAddonProductRelations>
         <href><![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations?productId=cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=]]></href>
     </productAddonProductRelations>
+    <productReviews>
+        <href><![CDATA[https://shopname.api2.myshoprenter.hu/merchant-api/products/1/reviews]]></href>
+    </productReviews>
 </response>

@@ -495,6 +495,14 @@
             },
             "required": false,
             "readonly": true
+        },
+        {
+            "name": "productReviews",
+            "description": {
+                "en": "Link to the reviews of the product. It points to the <a href=\"/api/product_review.html\">Product Review</a> API2 (Merchant API) endpoint, which requires an OAuth access token."
+            },
+            "required": false,
+            "readonly": true
         }
     ],
     "endpoints": {
