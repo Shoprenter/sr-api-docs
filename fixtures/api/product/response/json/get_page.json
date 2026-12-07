@@ -126,6 +126,9 @@
             },
             "collateralProducts": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTI0NTE=/collateralProducts"
+            },
+            "productReviews": {
+                "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/1/reviews"
             }
         },
         {
@@ -240,6 +243,9 @@
             },
             "collateralProducts": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTMwMTI=/collateralProducts"
+            },
+            "productReviews": {
+                "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/2/reviews"
             }
         },
         {
@@ -354,6 +360,9 @@
             },
             "collateralProducts": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTM5NzU=/collateralProducts"
+            },
+            "productReviews": {
+                "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/3/reviews"
             }
         },
         {
@@ -468,6 +477,9 @@
             },
             "collateralProducts": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTM5NzY=/collateralProducts"
+            },
+            "productReviews": {
+                "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/4/reviews"
             }
         },
         {
@@ -582,6 +594,9 @@
             },
             "collateralProducts": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTQzOTA=/collateralProducts"
+            },
+            "productReviews": {
+                "href": "https://shopname.api2.myshoprenter.hu/merchant-api/products/5/reviews"
             }
         }
     ]

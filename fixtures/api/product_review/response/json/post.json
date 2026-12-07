@@ -1,0 +1,12 @@
+{
+    "id": 12,
+    "productId": 49,
+    "customerId": 0,
+    "author": "John Doe",
+    "text": "Great product, fast delivery!",
+    "rating": 5,
+    "status": 1,
+    "verifiedPurchase": false,
+    "dateCreated": "2026-11-20T14:30:00",
+    "dateUpdated": null
+}
