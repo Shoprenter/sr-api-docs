@@ -249,7 +249,7 @@
                 {
                     "name": "createdBefore",
                     "description": {
-                            "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
+                        "en": "Search parameter (Reviews created on or before the given date, format: <strong>YYYY-MM-DDTHH:MM:SS</strong>)."
                     }
                 }
             ],
