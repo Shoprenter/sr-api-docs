@@ -1,6 +1,14 @@
 # Functions
 
-The ShopRenter uses the [TWIG](https://twig.symfony.com) template engine for theme files. Therefore, every tpl file is based on TWIG syntax. In addition to the basic functions and filters shown in the TWIG documentation, ShopRenter provides custom functions and filters to facilitate frontend development.
+The ShopRenter uses the [TWIG](https://twig.symfony.com) template engine for theme files. Therefore, every tpl file is based on TWIG syntax. In addition to some standard Twig functions, ShopRenter provides custom functions and filters to facilitate frontend development.
+
+- :red_circle: IMPORTANT: Only the functions listed on this page are supported in templates. Others may be unavailable, or may change or be removed without notice. Using an unavailable one stops the page with an error.
+
+## Standard Twig functions
+
+The following standard Twig functions are available. See the [Twig documentation](https://twig.symfony.com/doc/1.x/functions/index.html) for how they work: `include`, `cycle`, `range`, `max`, `min`, `date`, `random`.
+
+Twig tests (for example `is defined`, `is empty`, `is even`, `same as`), operators (for example `in`, `~`, `??`, `starts with`) and the special functions `parent()`, `block()` and `attribute()` can also be used.
 
 ## add_body_class()
 
@@ -142,7 +150,7 @@ Example:
 ```twig
 {% if isDeviceType('desktop') %}
     Only appears on desktop
-{% else if isDeviceType('mobile') %}
+{% elseif isDeviceType('mobile') %}
     <div>[-.-]</div>
 {% endif %}
 ```
@@ -157,4 +165,72 @@ Output when viewed on a mobile phone:
 
 ```html
 <div>[-.-]</div>
+```
+
+## getDeviceType()
+
+Returns the type of the visitor's device. Use it when you need the value itself; for conditions, [`isDeviceType()`](#isdevicetype) is simpler.
+
+### Syntax
+
+```
+getDeviceType()
+```
+
+### Return value
+
+`mobile`, `tablet` or `desktop`.
+
+```twig
+<div class="header header--{{ getDeviceType() }}">...</div>
+```
+
+## checkRoute()
+
+Checks whether the current route contains the given text.
+
+### Syntax
+
+```
+checkRoute(route)
+```
+
+### Return value
+
+Returns true if the current route **contains** the given text. It is a partial match: `checkRoute('product')` is also true on `product/category`.
+
+```twig
+{% if not checkRoute('checkout') %}
+    <div class="cart-dropdown">...</div>
+{% endif %}
+```
+
+## entity_decode()
+
+Converts HTML entities back to characters, like the [`html_entity_decode`](01_global_filters.md#html_entity_decode) filter.
+
+- :red_circle: IMPORTANT: The output is not escaped. Do not use it on text that visitors can enter.
+
+### Syntax
+
+```
+entity_decode(text)
+```
+
+```twig
+{{ entity_decode(nanobar_text) }}
+```
+
+## getBadge()
+
+Renders the badges (labels) of a product.
+
+### Syntax
+
+```
+{{ getBadge(productId) }}
+```
+
+```twig
+{{ getBadge(product.product_id) }}
 ```
