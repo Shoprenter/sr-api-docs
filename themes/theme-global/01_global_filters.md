@@ -6,6 +6,67 @@ Filters allow us to modify the output of certain data. To use a filter, enclose 
 {{ data | filter_name | filter_name2 }}
 ```
 
+- :red_circle: IMPORTANT: Only the filters listed on this page are supported in templates. Others may be unavailable, or may change or be removed without notice. Using an unavailable one stops the page with an error.
+
+## Standard Twig filters
+
+The following standard Twig filters are available. See the [Twig documentation](https://twig.symfony.com/doc/1.x/filters/index.html) for how they work:
+
+`join`, `merge`, `length`, `default`, `replace`, `date`, `date_modify`, `json_encode`, `striptags`, `escape`, `e`, `format`, `trim`, `slice`, `split`, `first`, `last`, `keys`, `sort`, `upper`, `lower`, `number_format`, `capitalize`, `title`, `filter`, `map`, `batch`, `raw`, `url_encode`, `nl2br`.
+
+Other filters from the Twig documentation (for example `abs`, `reverse` or `column`) are not available.
+
+## trans
+
+`string | trans` - _string return value_
+
+Returns the text of a language key of the current template in the current language.
+
+```twig
+{{ 'text_reading_time' | trans }}
+```
+
+## url_rewrite
+
+`string | url_rewrite` - _string return value_
+
+Turns an internal URL (`/index.php?route=...`) into the shop's search-engine-friendly URL, if one exists.
+
+<table>
+<tr>
+    <td>Code:</td>
+    <td>Output:</td>
+</tr>
+<tr>
+<td>
+
+```twig
+<a href="{{ ('/index.php?route=product/product&product_id=' ~ product.product_id) | url_rewrite }}">...</a>
+```
+
+</td>
+<td>
+
+```html
+<a href="/blue-t-shirt">...</a>
+```
+
+</td>
+</tr>
+</table>
+
+## html_entity_decode
+
+`string | html_entity_decode` - _string return value_
+
+Converts HTML entities (for example `&amp;`, `&quot;`) back to characters. Useful before `striptags` when a text is stored with entities.
+
+- :red_circle: IMPORTANT: The output is not escaped. Do not use it on text that visitors can enter.
+
+```twig
+{{ information.getLocalDescription.getIntroText | html_entity_decode | striptags | trim }}
+```
+
 ---
 
 ## asset_url
@@ -93,7 +154,9 @@ It works with the provided string of hexadecimal color codes.
 ## currency_format
 `number | currency_format` - _string return value_
 
-It formats a given price according to the currency settings of the online store.
+It converts the given amount from the shop's default currency to the currency the visitor has selected, then formats it according to that currency's settings.
+
+- :red_circle: IMPORTANT: Pass a raw number in the shop's default currency. Prices that already arrive formatted (for example `price` or `shipping_cost` in product data) must not be formatted again.
 
 <table>
 <tr>
@@ -413,12 +476,12 @@ Output:
 
 ---
 
-## placeholder_svg
+## placeholder_svg_tag
 
 `string | placeholder_svg_tag` - _string return value_
 
 
-The placeholder_svg filter can be used to generate SVG-format placeholder images.
+The placeholder_svg_tag filter can be used to generate SVG-format placeholder images.
 
 ### Example
 <table>

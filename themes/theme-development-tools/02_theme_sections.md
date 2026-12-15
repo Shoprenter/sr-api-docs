@@ -287,7 +287,7 @@ Example:
                     {
                         "type": "text",
                         "name": "title",
-                        "multilang": true
+                        "multilang": true,
                         "label": {
                             "hu": "Cím",
                             "en": "Title of something"
