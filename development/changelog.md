@@ -1,5 +1,10 @@
 # API changelog
 
+#### 2026.12.16
+A change has been made to the [Product Resource](../api/product.md) and the [ProductExtend Resource](../api/product_extend.md):
+
+- A new field has been added: **manufacturerGuaranteeMonths** - the manufacturer's voluntary guarantee in months.
+
 #### 2026.12.01
 
 A new **DELETE** endpoint has been added to the [Order Resource](../api/order.md):
