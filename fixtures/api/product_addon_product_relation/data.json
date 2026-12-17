@@ -27,7 +27,7 @@
         {
             "name": "quantity",
             "description": {
-                "en": "Quantity of the product addon per one unit of the product. For a required, auto-scaling addon the quantity added to the cart is the product quantity multiplied by this value; for other addons it is this value.<br>A whole number between 1 and 2147483647; other values are rejected with HTTP 400 (error code 40005).<br>Default: 1 on creation. If it is omitted on modification, the stored value is kept."
+                "en": "Quantity of the product addon per one unit of the product. If the addon is auto-scaling, the quantity added to the cart is the product quantity multiplied by this value; otherwise it is this value.<br>A whole number between 1 and 2147483647; other values are rejected with HTTP 400 (error code 40005).<br>Default: 1 on creation. If it is omitted on modification, the stored value is kept."
             },
             "required": false,
             "readonly": false
@@ -113,7 +113,7 @@
                 "en": "\/productAddonProductRelations\/relation id"
             },
             "description": {
-                "en": "It is used for modification only."
+                "en": "It is used for modification only. Only the quantity field can be modified."
             },
             "parameters": [],
             "example": {

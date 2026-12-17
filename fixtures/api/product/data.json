@@ -489,7 +489,7 @@
             "readonly": true
         },
         {
-            "name": "productAddonRelations",
+            "name": "productAddonProductRelations",
             "description": {
                 "en": "Links to Resources describing the relationship between the product and product addons."
             },

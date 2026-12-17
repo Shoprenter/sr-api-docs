@@ -1,10 +1,14 @@
 # API changelog
 
-#### TODO-RELEASE-DATE
+#### 2026.11.25
 
 A change has been made to the [Product Addon Product Relation Resource](../api/product_addon_product_relation.md):
 
 - A new field has been added: **quantity** - the quantity of the product addon per one unit of the product (e.g. the number of deposit fee items per product).
+
+A change has been made to the [Product Extend Resource](../api/product_extend.md):
+
+- The **quantity** field can also be set in the **productAddonProductRelations** list.
 
 #### 2026.07.17
 

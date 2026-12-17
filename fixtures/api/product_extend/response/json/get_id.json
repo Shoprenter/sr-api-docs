@@ -433,13 +433,14 @@
     },
     "productAddonProductRelations": [
         {
-            "href": "https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTE4",
-            "id": "cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTE4",
+            "href": "https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTE4JnByb2R1Y3RfaWQ9MTcwNw==",
+            "id": "cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTE4JnByb2R1Y3RfaWQ9MTcwNw==",
+            "quantity": "3",
             "product": {
                 "href": "https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTE3MDc="
             },
             "productAddon": {
-                "href": "https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdC1wcm9kdWN0X2lkPTExOA=="
+                "href": "https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdEFkZG9uLWlkPTExOA=="
             }
         }
     ]

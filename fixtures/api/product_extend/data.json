@@ -513,12 +513,12 @@
             "readonly": true
         },
         {
-            "name": "productAddonRelations",
+            "name": "productAddonProductRelations",
             "description": {
-                "en": "Links to Resources describing the relationship between the product and product addons."
+                "en": "Relationships between the product and product addons, with the quantity of each addon per one unit of the product (see the quantity field of the Product Addon Product Relation Resource).<br>On PUT the list replaces the stored relationships. If quantity is omitted for an addon that is already linked, the stored value is kept; for a new addon it is 1.<br>The stored value is kept only if the addon is identified by its API id. If the addon is identified by its OuterID, an omitted quantity is set to 1, so always send quantity in that case."
             },
             "required": false,
-            "readonly": true
+            "readonly": false
         }
     ],
     "endpoints": {

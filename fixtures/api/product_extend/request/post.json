@@ -132,18 +132,21 @@
     "productAddonProductRelations": [
         {
             "productAddon": {
-                "id": "cHJvZHVjdC1wcm9kdWN0X2lkPTEyMA=="
-            }
+                "id": "cHJvZHVjdEFkZG9uLWlkPTEyMA=="
+            },
+            "quantity": 2
         },
         {
             "productAddon": {
-                "id": "cHJvZHVjdC1wcm9kdWN0X2lkPTExOQ=="
-            }
+                "id": "cHJvZHVjdEFkZG9uLWlkPTExOQ=="
+            },
+            "quantity": 1
         },
         {
             "productAddon": {
-                "id": "cHJvZHVjdC1wcm9kdWN0X2lkPTExOA=="
-            }
+                "id": "cHJvZHVjdEFkZG9uLWlkPTExOA=="
+            },
+            "quantity": 3
         }
     ]
 }

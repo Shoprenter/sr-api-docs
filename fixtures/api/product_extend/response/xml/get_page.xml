@@ -784,11 +784,14 @@
             </productAddons>
             <productAddonProductRelations>
                 <href>
-                    <![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTIw]]>
+                    <![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTIwJnByb2R1Y3RfaWQ9MTcwNw==]]>
                 </href>
                 <id>
-                    <![CDATA[cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTIw]]>
+                    <![CDATA[cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTIwJnByb2R1Y3RfaWQ9MTcwNw==]]>
                 </id>
+                <quantity>
+                    <![CDATA[2]]>
+                </quantity>
                 <product>
                     <href>
                         <![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTE3MDc=]]>
@@ -796,7 +799,7 @@
                 </product>
                 <productAddon>
                     <href>
-                        <![CDATA[https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdC1wcm9kdWN0X2lkPTEyMA==]]>
+                        <![CDATA[https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdEFkZG9uLWlkPTEyMA==]]>
                     </href>
                 </productAddon>
             </productAddonProductRelations>
@@ -1574,11 +1577,14 @@
             </productAddons>
             <productAddonProductRelations>
                 <href>
-                    <![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTIw]]>
+                    <![CDATA[https://shopname.api.myshoprenter.hu/productAddonProductRelations/cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTIwJnByb2R1Y3RfaWQ9MTcwNw==]]>
                 </href>
                 <id>
-                    <![CDATA[cHJvZHVjdENvbGxhdGVyYWxQcm9kdWN0UmVsYXRpb24tcHJvZHVjdF9pZD0xNzA3JmNvbGxhdGVyYWxfaWQ9MTIw]]>
+                    <![CDATA[cHJvZHVjdEFkZG9uUHJvZHVjdFJlbGF0aW9uLXByb2R1Y3RfYWRkb25faWQ9MTIwJnByb2R1Y3RfaWQ9MTcwNw==]]>
                 </id>
+                <quantity>
+                    <![CDATA[2]]>
+                </quantity>
                 <product>
                     <href>
                         <![CDATA[https://shopname.api.myshoprenter.hu/products/cHJvZHVjdC1wcm9kdWN0X2lkPTE3MDc=]]>
@@ -1586,7 +1592,7 @@
                 </product>
                 <productAddon>
                     <href>
-                        <![CDATA[https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdC1wcm9kdWN0X2lkPTEyMA==]]>
+                        <![CDATA[https://shopname.api.myshoprenter.hu/productAddons/cHJvZHVjdEFkZG9uLWlkPTEyMA==]]>
                     </href>
                 </productAddon>
             </productAddonProductRelations>
