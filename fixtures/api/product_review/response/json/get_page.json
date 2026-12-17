@@ -14,7 +14,11 @@
             "status": 1,
             "verifiedPurchase": true,
             "dateCreated": "2026-11-25T09:12:45",
-            "dateUpdated": "2026-11-26T10:00:00"
+            "dateUpdated": "2026-11-26T10:00:00",
+            "replyAuthor": null,
+            "replyText": "We are sorry to hear that. Please check our size chart before ordering.",
+            "replyDateCreated": "2026-11-26T11:20:00",
+            "replyDateUpdated": "2026-11-27T09:05:00"
         },
         {
             "id": 12,
@@ -26,7 +30,11 @@
             "status": 1,
             "verifiedPurchase": false,
             "dateCreated": "2026-11-20T14:30:00",
-            "dateUpdated": null
+            "dateUpdated": null,
+            "replyAuthor": "Customer Service",
+            "replyText": "Thank you for your feedback, we are glad you like it!",
+            "replyDateCreated": "2026-11-21T08:15:00",
+            "replyDateUpdated": null
         }
     ]
 }

@@ -1,5 +1,12 @@
 # API changelog
 
+#### 2026.12.17
+
+A change has been made to the [ProductReview Resource](../api/product_review.md):
+
+- Four new read-only fields have been added that contain the shop's reply to the review: **replyAuthor**, **replyText**, **replyDateCreated** and **replyDateUpdated**.
+- The fields are **null** if the review has no reply. The reply can be managed in the admin interface only; if these fields are sent in a POST or PUT request, they are ignored.
+
 #### 2026.12.10
 
 A new API Resource [ProductReview](../api/product_review.md) has been added.

@@ -8,5 +8,9 @@
     "status": 1,
     "verifiedPurchase": false,
     "dateCreated": "2026-11-20T14:30:00",
-    "dateUpdated": null
+    "dateUpdated": null,
+    "replyAuthor": null,
+    "replyText": null,
+    "replyDateCreated": null,
+    "replyDateUpdated": null
 }
