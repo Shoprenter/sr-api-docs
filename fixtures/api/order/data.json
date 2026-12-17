@@ -393,6 +393,14 @@
             "readonly": false
         },
         {
+            "name": "loyaltyPointsTaxRate",
+            "description": {
+                "en": "Loyalty points tax rate at the time the order was placed. (-1 if no loyalty points were used on the order or no loyalty points tax class was set in the shop at that time)"
+            },
+            "required": false,
+            "readonly": false
+        },
+        {
             "name": "customer",
             "description": {
                 "en": "Customer link."
@@ -471,6 +479,14 @@
             },
             "required": false,
             "readonly": false
+        },
+        {
+            "name": "loyaltyPointsTaxClass",
+            "description": {
+                "en": "Loyalty points tax class link. null if no loyalty points were used on the order or no loyalty points tax class is set in the shop. The value reflects the shop's current loyalty points setting, not the one at the time the order was placed."
+            },
+            "required": false,
+            "readonly": true
         },
         {
             "name": "orderTotals",

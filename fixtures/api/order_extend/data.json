@@ -393,6 +393,14 @@
             "readonly": true
         },
         {
+            "name": "loyaltyPointsTaxRate",
+            "description": {
+                "en": "Loyalty points tax rate at the time the order was placed. (-1 if no loyalty points were used on the order or no loyalty points tax class was set in the shop at that time)"
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
             "name": "customer",
             "description": {
                 "en": "Customer link."
@@ -476,6 +484,14 @@
             "name": "coupon *",
             "description": {
                 "en": "Coupon data for the order entered as an object."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "loyaltyPointsTaxClass *",
+            "description": {
+                "en": "Data of the loyalty points tax class, given in object form. Empty ([]) if no loyalty points were used on the order or no loyalty points tax class is set in the shop. The value reflects the shop's current loyalty points setting, not the one at the time the order was placed."
             },
             "required": false,
             "readonly": true

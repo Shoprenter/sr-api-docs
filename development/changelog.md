@@ -1,5 +1,12 @@
 # API changelog
 
+#### 2026.12.10
+
+A change has been made to the [Order Resource](../api/order.md) and the [OrderExtend Resource](../api/order_extend.md):
+
+- A new read-only field has been added: **loyaltyPointsTaxClass** - The tax class of the loyalty points (a link in Order, an embedded object in OrderExtend). It is empty (null in Order, [] in OrderExtend) if no loyalty points were used on the order or no loyalty points tax class is set in the shop, and it reflects the shop's current setting, not the one at the time the order was placed.
+- The existing **loyaltyPointsTaxRate** field is now documented: the loyalty points tax rate at the time the order was placed (-1 if no loyalty points tax rate was applied).
+
 #### 2026.12.01
 
 A new **DELETE** endpoint has been added to the [Order Resource](../api/order.md):
