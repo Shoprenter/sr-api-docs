@@ -79,6 +79,38 @@
             },
             "required": false,
             "readonly": true
+        },
+        {
+            "name": "replyAuthor",
+            "description": {
+                "en": "Name of the author of the shop's reply to the review. <strong>null</strong> if the review has no reply, or if no name was given for the reply (in this case the name of the shop is displayed in the storefront). The reply can be managed in the admin interface only."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "replyText",
+            "description": {
+                "en": "Text of the shop's reply to the review. <strong>null</strong> if the review has no reply. The reply can be managed in the admin interface only."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "replyDateCreated",
+            "description": {
+                "en": "Date of the shop's reply in <strong>YYYY-MM-DDTHH:MM:SS</strong> format. <strong>null</strong> if the review has no reply."
+            },
+            "required": false,
+            "readonly": true
+        },
+        {
+            "name": "replyDateUpdated",
+            "description": {
+                "en": "Date of the last modification of the shop's reply in <strong>YYYY-MM-DDTHH:MM:SS</strong> format. It is <strong>null</strong> if the review has no reply, or until the reply has been modified."
+            },
+            "required": false,
+            "readonly": true
         }
     ],
     "endpoints": {
